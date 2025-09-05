@@ -1,0 +1,5 @@
+ID,Description,Completed,CreatedAt,Categories,Priority,Deadline,Recurring,NextDueDate,ParentID
+1,selamat belajar golang,true,2025-08-27T17:48:07Z,,0,,,,0
+2,My new important task,false,2025-08-28T00:45:16Z,work,1,2025-08-30T00:00:00Z,,,0
+3,My daily task,true,2025-08-28T00:55:14Z,,0,,daily,2025-08-28T00:55:14Z,0
+4,My daily task,false,2025-08-28T00:55:25Z,,0,2025-08-29T00:55:14Z,daily,2025-08-29T00:55:14Z,3
